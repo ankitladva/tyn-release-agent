@@ -75,4 +75,4 @@ uv run python -m unittest discover -s tests -v
 
 ## Design
 
-See [DESIGN.md](DESIGN.md). This implementation was written with AI assistance in Cursor. The assessment logic and tests are in this repository; the dataset was not pasted into a model prompt.
+See [DESIGN.md](DESIGN.md). 
