@@ -1,0 +1,19 @@
+[project]
+name = "tyn-release"
+version = "0.1.0"
+description = "Tool-using agent that decides whether Jira evidence satisfies a software release."
+readme = "README.md"
+authors = [
+    { name = "ankitladva", email = "ankit876ladva@gmail.com" }
+]
+requires-python = ">=3.10"
+dependencies = [
+    "httpx==0.28.1",
+]
+
+[project.scripts]
+tyn-release = "tyn_release.cli:main"
+
+[build-system]
+requires = ["uv_build>=0.12.24,<0.13.0"]
+build-backend = "uv_build"

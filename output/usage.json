@@ -1,0 +1,20 @@
+{
+  "elapsed_seconds": 0.006,
+  "usage": {
+    "judge": "rules",
+    "backend": "local",
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "tool_calls": 70,
+    "by_tool": {
+      "get_manifest": 1,
+      "list_requirements": 1,
+      "get_issue": 12,
+      "get_links": 34,
+      "get_evidence": 22
+    }
+  },
+  "overall": "BLOCKED",
+  "judge": "rules",
+  "backend": "local"
+}
